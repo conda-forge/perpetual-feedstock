@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: perpetual
-  version: "2.6.2"
+  version: "2.7.1"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/perpetual-${{ version }}.tar.gz
-  sha256: 860b5072b7c0041cffceac95904af884631b2fb98996cba19020205b2dd81971
+  sha256: cc22069eeff55399527f5830a24d823be6062e4a65b3ac11c5c6fe10e4a09d85
 
 build:
   number: 0
